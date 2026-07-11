@@ -1,0 +1,5 @@
+CLASS /eacm/bp_i_pragepg DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF /eacm/i_pragepg.
+ENDCLASS.
+
+CLASS /eacm/bp_i_pragepg IMPLEMENTATION.
+ENDCLASS.

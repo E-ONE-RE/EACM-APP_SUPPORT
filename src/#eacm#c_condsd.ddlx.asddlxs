@@ -1,0 +1,25 @@
+@Metadata.layer: #CUSTOMER
+annotate entity /EACM/C_Condsd with
+{
+  @UI.facet: [{ id: 'General', type: #IDENTIFICATION_REFERENCE, label: 'Sales conditions mapping', position: 10 }]
+
+  @UI: { lineItem: [{ position: 10 }], identification: [{ position: 10 }], selectionField: [{ position: 10 }] }
+  Vkorg;
+
+  @UI: { lineItem: [{ position: 20 }], identification: [{ position: 20 }], selectionField: [{ position: 20 }] }
+  Kschl;
+
+  @UI: { lineItem: [{ position: 30 }], identification: [{ position: 30 }] }
+  Kschl1;
+
+  @UI.hidden: true
+  CreatedBy;
+  @UI.hidden: true
+  CreatedAt;
+  @UI.hidden: true
+  ChangedBy;
+  @UI.hidden: true
+  ChangedAt;
+  @UI.hidden: true
+  LocalLastChangedAt;
+}

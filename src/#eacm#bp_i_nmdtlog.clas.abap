@@ -1,0 +1,5 @@
+CLASS /eacm/bp_i_nmdtlog DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF /eacm/i_nmdtlog.
+ENDCLASS.
+
+CLASS /eacm/bp_i_nmdtlog IMPLEMENTATION.
+ENDCLASS.

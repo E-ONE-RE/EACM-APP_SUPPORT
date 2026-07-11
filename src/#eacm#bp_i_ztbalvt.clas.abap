@@ -1,0 +1,5 @@
+CLASS /eacm/bp_i_ztbalvt DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF /eacm/i_ztbalvt.
+ENDCLASS.
+
+CLASS /eacm/bp_i_ztbalvt IMPLEMENTATION.
+ENDCLASS.

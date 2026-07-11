@@ -1,0 +1,42 @@
+managed implementation in class /eacm/bp_i_toc2sc unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for /EACM/I_Toc2sc //alias <alias_name>
+persistent table /eacm/toc2sc
+extensible
+draft table /eacm/toc2sc_d
+etag master LocalLastChangedAt
+lock master total etag ChangedAt
+authorization master ( global )
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly ) CreatedBy,
+  CreatedAt,
+  ChangedBy,
+  ChangedAt,
+  LocalLastChangedAt;
+
+  field ( mandatory : create ) vkorg;
+  field ( readonly : update ) vkorg;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for /eacm/toc2sc corresponding extensible
+    {
+      Vkorg              = vkorg;
+      Gsber              = gsber;
+      CreatedBy          = CREATED_BY;
+      CreatedAt          = CREATED_AT;
+      ChangedBy          = CHANGED_BY;
+      ChangedAt          = CHANGED_AT;
+      LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+    }
+
+}

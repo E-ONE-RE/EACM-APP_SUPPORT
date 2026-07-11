@@ -1,0 +1,156 @@
+@Metadata.layer: #CUSTOMER
+annotate entity /EACM/C_Ztbalvt with
+{
+  @UI.facet: [
+    { id: 'General', type: #IDENTIFICATION_REFERENCE, label: 'General', position: 10 },
+    { id: 'Amounts', type: #FIELDGROUP_REFERENCE, targetQualifier: 'Amounts', label: 'Amounts', position: 20 },
+    { id: 'SecondaryAmounts', type: #FIELDGROUP_REFERENCE, targetQualifier: 'SecondaryAmounts', label: 'Secondary Amounts', position: 30 },
+    { id: 'References', type: #FIELDGROUP_REFERENCE, targetQualifier: 'References', label: 'References', position: 40 }
+  ]
+
+  @UI: { lineItem: [{ position: 10 }], identification: [{ position: 10 }], selectionField: [{ position: 10 }] }
+  Vkorg;
+
+  @UI: { lineItem: [{ position: 20 }], identification: [{ position: 20 }], selectionField: [{ position: 20 }] }
+  Vtweg;
+
+  @UI: { lineItem: [{ position: 30 }], identification: [{ position: 30 }], selectionField: [{ position: 30 }] }
+  Zcdaz;
+
+  @UI: { lineItem: [{ position: 40 }], identification: [{ position: 40 }], selectionField: [{ position: 40 }] }
+  Belnr;
+
+  @UI: { lineItem: [{ position: 50 }], identification: [{ position: 50 }] }
+  Vbeln;
+
+  @UI: { lineItem: [{ position: 60 }], identification: [{ position: 60 }] }
+  Fkdat;
+
+  @UI: { identification: [{ position: 70 }] }
+  Vkorgt;
+
+  @UI: { identification: [{ position: 80 }] }
+  Vtwegt;
+
+  @UI: { lineItem: [{ position: 90 }], identification: [{ position: 90 }] }
+  Name1;
+
+  @UI: { identification: [{ position: 100 }] }
+  Ztpag;
+
+  @UI: { identification: [{ position: 110 }] }
+  Bldat;
+
+  @UI: { lineItem: [{ position: 120 }], identification: [{ position: 120 }] }
+  Blart;
+
+  @UI: { identification: [{ position: 130 }] }
+  Ltext;
+
+  @UI: { identification: [{ position: 140 }] }
+  Zclpr;
+
+  @UI: { identification: [{ position: 150 }] }
+  Maktx;
+
+  @UI: { lineItem: [{ position: 160 }], identification: [{ position: 160 }] }
+  Waerk;
+
+  @UI: { lineItem: [{ position: 170 }], fieldGroup: [{ qualifier: 'Amounts', position: 10 }] }
+  Imp1;
+
+  @UI: { lineItem: [{ position: 180 }], fieldGroup: [{ qualifier: 'Amounts', position: 20 }] }
+  Imp2;
+
+  @UI: { fieldGroup: [{ qualifier: 'Amounts', position: 30 }] }
+  Imp3;
+
+  @UI: { fieldGroup: [{ qualifier: 'Amounts', position: 40 }] }
+  Imp4;
+
+  @UI: { fieldGroup: [{ qualifier: 'Amounts', position: 50 }] }
+  Imp4dc;
+
+  @UI: { fieldGroup: [{ qualifier: 'Amounts', position: 60 }] }
+  Zpercsosp;
+
+  @UI: { fieldGroup: [{ qualifier: 'Amounts', position: 70 }] }
+  Imp5;
+
+  @UI: { identification: [{ position: 170 }] }
+  Kunrg;
+
+  @UI: { identification: [{ position: 180 }] }
+  DesCom;
+
+  @UI: { fieldGroup: [{ qualifier: 'SecondaryAmounts', position: 10 }] }
+  ZimppI;
+
+  @UI: { identification: [{ position: 190 }] }
+  Zwaer;
+
+  @UI: { fieldGroup: [{ qualifier: 'SecondaryAmounts', position: 20 }] }
+  Imp2sp;
+
+  @UI: { fieldGroup: [{ qualifier: 'SecondaryAmounts', position: 30 }] }
+  Imp4sp;
+
+  @UI: { fieldGroup: [{ qualifier: 'SecondaryAmounts', position: 40 }] }
+  Imp5sp;
+
+  @UI: { fieldGroup: [{ qualifier: 'SecondaryAmounts', position: 50 }] }
+  Imp2vs;
+
+  @UI: { fieldGroup: [{ qualifier: 'SecondaryAmounts', position: 60 }] }
+  Imp4vs;
+
+  @UI: { fieldGroup: [{ qualifier: 'SecondaryAmounts', position: 70 }] }
+  Imp5vs;
+
+  @UI: { fieldGroup: [{ qualifier: 'References', position: 10 }] }
+  Kurrf;
+
+  @UI: { fieldGroup: [{ qualifier: 'References', position: 20 }] }
+  Zimmg;
+
+  @UI: { fieldGroup: [{ qualifier: 'References', position: 30 }] }
+  Zwaersp;
+
+  @UI: { fieldGroup: [{ qualifier: 'References', position: 40 }] }
+  Zkurrfp;
+
+  @UI: { fieldGroup: [{ qualifier: 'References', position: 50 }] }
+  Zdest;
+
+  @UI: { fieldGroup: [{ qualifier: 'References', position: 60 }] }
+  DesDest;
+
+  @UI: { fieldGroup: [{ qualifier: 'References', position: 70 }] }
+  Ztpcd;
+
+  @UI: { fieldGroup: [{ qualifier: 'References', position: 80 }] }
+  Zidfs;
+
+  @UI: { fieldGroup: [{ qualifier: 'References', position: 90 }] }
+  Zlord;
+
+  @UI: { fieldGroup: [{ qualifier: 'References', position: 100 }] }
+  Zamcf;
+
+  @UI: { fieldGroup: [{ qualifier: 'References', position: 110 }] }
+  Zimpe;
+
+  @UI: { fieldGroup: [{ qualifier: 'References', position: 120 }] }
+  Zinc;
+
+  @UI.hidden: true
+  CreatedBy;
+  @UI.hidden: true
+  CreatedAt;
+  @UI.hidden: true
+  ChangedBy;
+  @UI.hidden: true
+  ChangedAt;
+  @UI.hidden: true
+  LocalLastChangedAt;
+}

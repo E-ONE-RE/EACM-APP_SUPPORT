@@ -1,0 +1,87 @@
+managed implementation in class /eacm/bp_i_ztbalvt unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for /EACM/I_Ztbalvt //alias <alias_name>
+persistent table /eacm/ztbalvt
+extensible
+draft table /eacm/ztbalvt_d
+etag master LocalLastChangedAt
+lock master total etag ChangedAt
+authorization master ( global )
+{
+  create ( authorization : global );
+  update;
+  delete;
+
+  field ( readonly )
+  CreatedBy,
+  CreatedAt,
+  ChangedBy,
+  ChangedAt,
+  LocalLastChangedAt;
+
+  field ( mandatory : create ) Vkorg, Vtweg, Zcdaz, Belnr;
+  field ( readonly : update ) Vkorg, Vtweg, Zcdaz, Belnr;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for /eacm/ztbalvt corresponding extensible
+    {
+      Vkorg              = VKORG;
+      Vtweg              = VTWEG;
+      Zcdaz              = ZCDAZ;
+      Belnr              = BELNR;
+      Vbeln              = VBELN;
+      Fkdat              = FKDAT;
+      Vkorgt             = VKORGT;
+      Vtwegt             = VTWEGT;
+      Name1              = NAME1;
+      Ztpag              = ZTPAG;
+      Bldat              = BLDAT;
+      Blart              = BLART;
+      Ltext              = LTEXT;
+      Zclpr              = ZCLPR;
+      Maktx              = MAKTX;
+      Waerk              = WAERK;
+      Imp1               = IMP1;
+      Imp2               = IMP2;
+      Imp3               = IMP3;
+      Imp4               = IMP4;
+      Imp4dc             = IMP4DC;
+      Zpercsosp          = ZPERCSOSP;
+      Imp5               = IMP5;
+      Kunrg              = KUNRG;
+      DesCom             = des_com;
+      ZimppI             = zimpp_i;
+      Zwaer              = ZWAER;
+      Imp2sp             = IMP2SP;
+      Imp4sp             = IMP4SP;
+      Imp5sp             = IMP5SP;
+      Imp2vs             = IMP2VS;
+      Imp4vs             = IMP4VS;
+      Imp5vs             = IMP5VS;
+      Kurrf              = KURRF;
+      Zimmg              = ZIMMG;
+      Zwaersp            = ZWAERSP;
+      Zkurrfp            = ZKURRFP;
+      Zdest              = ZDEST;
+      DesDest            = des_dest;
+      Ztpcd              = ZTPCD;
+      Zidfs              = ZIDFS;
+      Zlord              = ZLORD;
+      Zamcf              = ZAMCF;
+      Zimpe              = ZIMPE;
+      Zinc               = ZINC;
+      CreatedBy          = CREATED_BY;
+      CreatedAt          = CREATED_AT;
+      ChangedBy          = CHANGED_BY;
+      ChangedAt          = CHANGED_AT;
+      LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+    }
+
+}

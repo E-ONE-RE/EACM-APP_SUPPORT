@@ -1,0 +1,42 @@
+managed implementation in class /eacm/bp_i_fraexerr unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for /EACM/I_FraExErr //alias <alias_name>
+persistent table /eacm/fra_ex_err
+extensible
+draft table /eacm/fraexerr_d
+etag master LocalLastChangedAt
+lock master total etag ChangedAt
+authorization master ( global )
+{
+  create ( authorization : global );
+  update;
+  delete;
+
+  field ( readonly )
+  CreatedBy,
+  CreatedAt,
+  ChangedBy,
+  ChangedAt,
+  LocalLastChangedAt;
+
+  field ( mandatory : create ) Code;
+  field ( readonly : update ) Code;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for /eacm/fra_ex_err corresponding extensible
+    {
+      Code               = code;
+      CreatedBy          = created_by;
+      CreatedAt          = CREATED_AT;
+      ChangedBy          = CHANGED_BY;
+      ChangedAt          = CHANGED_AT;
+      LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+    }
+}

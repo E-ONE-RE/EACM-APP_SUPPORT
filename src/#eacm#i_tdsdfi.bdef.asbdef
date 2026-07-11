@@ -1,0 +1,44 @@
+managed implementation in class /eacm/bp_i_tdsdfi unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for /EACM/I_Tdsdfi //alias <alias_name>
+persistent table /eacm/tdsdfi
+extensible
+draft table /eacm/tdsdfi_d
+etag master LocalLastChangedAt
+lock master total etag ChangedAt
+authorization master ( global )
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly )
+  CreatedBy,
+  CreatedAt,
+  ChangedBy,
+  ChangedAt,
+  LocalLastChangedAt;
+
+  field ( mandatory : create ) vkorg, fkart;
+  field ( readonly : update ) vkorg, fkart;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for /eacm/tdsdfi corresponding extensible
+    {
+      Vkorg              = vkorg;
+      fkart              = fkart;
+      Blart              = blart;
+      CreatedBy          = CREATED_BY;
+      CreatedAt          = CREATED_AT;
+      ChangedBy          = CHANGED_BY;
+      ChangedAt          = CHANGED_AT;
+      LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+    }
+
+}

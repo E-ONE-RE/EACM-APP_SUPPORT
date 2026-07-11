@@ -1,0 +1,5 @@
+CLASS /eacm/bp_i_mdwerks DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF /eacm/i_mdwerks.
+ENDCLASS.
+
+CLASS /eacm/bp_i_mdwerks IMPLEMENTATION.
+ENDCLASS.

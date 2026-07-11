@@ -1,0 +1,51 @@
+managed implementation in class /eacm/bp_i_pragepg unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for /EACM/I_Pragepg //alias <alias_name>
+persistent table /eacm/pragepg
+extensible
+draft table /eacm/pragepg_d
+etag master LocalLastChangedAt
+lock master total etag ChangedAt
+authorization master ( global )
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly )
+  CreatedBy,
+  CreatedAt,
+  ChangedBy,
+  ChangedAt,
+  LocalLastChangedAt;
+
+  field ( mandatory : create ) Bukrs, Vkorg, Zcodag, Anno, Mese;
+  field ( readonly : update ) Bukrs, Vkorg, Zcodag, Anno, Mese;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for /eacm/pragepg corresponding extensible
+    {
+      Bukrs              = bukrs;
+      Vkorg              = vkorg;
+      Zcodag             = zcodag;
+      Anno               = anno;
+      Mese               = mese;
+      Zimpfatt           = zimpfatt;
+      Zimpncre           = zimpncre;
+      Zimpndeb           = zimpndeb;
+      Zprovv             = zprovv;
+      Waers              = waers;
+      CreatedBy          = CREATED_BY;
+      CreatedAt          = CREATED_AT;
+      ChangedBy          = CHANGED_BY;
+      ChangedAt          = CHANGED_AT;
+      LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+    }
+
+}

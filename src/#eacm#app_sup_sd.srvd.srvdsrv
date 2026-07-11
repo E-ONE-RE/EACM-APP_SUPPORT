@@ -1,0 +1,14 @@
+@EndUserText.label: 'eACM Support and Mapping Tables'
+define service /EACM/APP_SUP_SD {
+  expose /EACM/C_Abbuoni;
+  expose /EACM/C_Condsd;
+  expose /EACM/C_FraExErr;
+  expose /EACM/C_MdWerks;
+  expose /EACM/C_Nmdtlog;
+  expose /EACM/C_Pragepg;
+  expose /EACM/C_Tdsdfi;
+  expose /EACM/C_Toc2sc;
+  expose /EACM/C_Zdrga;
+  expose /EACM/C_Zdrgp;
+  expose /EACM/C_Ztbalvt;
+}

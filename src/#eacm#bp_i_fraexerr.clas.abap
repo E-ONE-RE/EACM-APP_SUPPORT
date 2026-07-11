@@ -1,0 +1,5 @@
+CLASS /eacm/bp_i_fraexerr DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF /eacm/i_fraexerr.
+ENDCLASS.
+
+CLASS /eacm/bp_i_fraexerr IMPLEMENTATION.
+ENDCLASS.

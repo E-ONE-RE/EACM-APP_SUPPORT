@@ -1,0 +1,52 @@
+managed implementation in class /eacm/bp_i_zdrgp unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for /EACM/I_Zdrgp //alias <alias_name>
+persistent table /eacm/zdrgp
+extensible
+draft table /eacm/zdrgp_d
+etag master LocalLastChangedAt
+lock master total etag ChangedAt
+authorization master ( global )
+{
+  create ( authorization : global );
+  update;
+  delete;
+
+  field ( readonly )
+  CreatedBy,
+  CreatedAt,
+  ChangedBy,
+  ChangedAt,
+  LocalLastChangedAt;
+
+  field ( mandatory : create ) Vkorg, Vtweg, Znmdt, Znver, Zcper, Zcabt, Zpabt, Zcreg, Zpreg, Zlang;
+  field ( readonly : update ) Vkorg, Vtweg, Znmdt, Znver, Zcper, Zcabt, Zpabt, Zcreg, Zpreg, Zlang;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for /eacm/zdrgp corresponding extensible
+    {
+      Vkorg              = vkorg;
+      Vtweg              = vtweg;
+      Znmdt              = znmdt;
+      Znver              = znver;
+      Zcper              = zcper;
+      Zcabt              = zcabt;
+      Zpabt              = zpabt;
+      Zcreg              = zcreg;
+      Zpreg              = zpreg;
+      Zlang              = zlang;
+      Zdesc              = zdesc;
+      CreatedBy          = CREATED_BY;
+      CreatedAt          = CREATED_AT;
+      ChangedBy          = CHANGED_BY;
+      ChangedAt          = CHANGED_AT;
+      LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+    }
+}

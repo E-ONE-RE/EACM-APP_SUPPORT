@@ -1,0 +1,276 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DOMA" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD01V>
+    <DOMNAME>/EACM/EFRAERRCOD</DOMNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DATATYPE>NUMC</DATATYPE>
+    <LENG>000003</LENG>
+    <OUTPUTLEN>000003</OUTPUTLEN>
+    <VALEXI>X</VALEXI>
+    <DDTEXT>FRA ripener error code</DDTEXT>
+   </DD01V>
+   <DD07V_TAB>
+    <DD07V>
+     <DOMNAME>/EACM/EFRAERRCOD</DOMNAME>
+     <VALPOS>0001</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>103</DOMVALUE_L>
+     <DDTEXT>Percentuale abbattimento abbassata</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>/EACM/EFRAERRCOD</DOMNAME>
+     <VALPOS>0002</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>310</DOMVALUE_L>
+     <DDTEXT>Documento già provvigionato</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>/EACM/EFRAERRCOD</DOMNAME>
+     <VALPOS>0003</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>311</DOMVALUE_L>
+     <DDTEXT>Nessuna fattura selezionata con i parametri inseriti</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>/EACM/EFRAERRCOD</DOMNAME>
+     <VALPOS>0004</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>312</DOMVALUE_L>
+     <DDTEXT>La fattura non è stata contabilizzata.</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>/EACM/EFRAERRCOD</DOMNAME>
+     <VALPOS>0005</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>313</DOMVALUE_L>
+     <DDTEXT>Lista non attiva</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>/EACM/EFRAERRCOD</DOMNAME>
+     <VALPOS>0006</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>314</DOMVALUE_L>
+     <DDTEXT>Non è stato possibile determinare il codice provvigione</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>/EACM/EFRAERRCOD</DOMNAME>
+     <VALPOS>0007</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>315</DOMVALUE_L>
+     <DDTEXT>Codice provvigione inesistente.</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>/EACM/EFRAERRCOD</DOMNAME>
+     <VALPOS>0008</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>316</DOMVALUE_L>
+     <DDTEXT>Contratto non valido</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>/EACM/EFRAERRCOD</DOMNAME>
+     <VALPOS>0009</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>317</DOMVALUE_L>
+     <DDTEXT>Contratto incompleto</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>/EACM/EFRAERRCOD</DOMNAME>
+     <VALPOS>0010</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>318</DOMVALUE_L>
+     <DDTEXT>Provvigione nulla (moltiplicaz. per zero).</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>/EACM/EFRAERRCOD</DOMNAME>
+     <VALPOS>0011</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>319</DOMVALUE_L>
+     <DDTEXT>no insert ZPRDO (SQL error)</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>/EACM/EFRAERRCOD</DOMNAME>
+     <VALPOS>0012</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>320</DOMVALUE_L>
+     <DDTEXT>Inserimento ZPRDO fallito</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>/EACM/EFRAERRCOD</DOMNAME>
+     <VALPOS>0013</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>321</DOMVALUE_L>
+     <DDTEXT>Convers. unità misura nel calcolo della provvigioni errata</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>/EACM/EFRAERRCOD</DOMNAME>
+     <VALPOS>0014</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>322</DOMVALUE_L>
+     <DDTEXT>Convers. valuta errata.</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>/EACM/EFRAERRCOD</DOMNAME>
+     <VALPOS>0015</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>324</DOMVALUE_L>
+     <DDTEXT>Per il mandato non esiste la parola chiave in ZVTRM</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>/EACM/EFRAERRCOD</DOMNAME>
+     <VALPOS>0016</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>325</DOMVALUE_L>
+     <DDTEXT>Errore nella determinazione del numero di estrazione</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>/EACM/EFRAERRCOD</DOMNAME>
+     <VALPOS>0017</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>326</DOMVALUE_L>
+     <DDTEXT>NESSUN RECORD ESTRATTO IN BASE ALLE SELEZIONI</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>/EACM/EFRAERRCOD</DOMNAME>
+     <VALPOS>0018</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>327</DOMVALUE_L>
+     <DDTEXT>Codice agente non valido per numero documento.</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>/EACM/EFRAERRCOD</DOMNAME>
+     <VALPOS>0019</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>340</DOMVALUE_L>
+     <DDTEXT>Prodotto Componente di KIT escluso da calcolo Provvigionale</DDTEXT>
+    </DD07V>
+   </DD07V_TAB>
+   <I18N_LANGS>
+    <LANGU>I</LANGU>
+   </I18N_LANGS>
+   <DD01_TEXTS>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Codice errore maturatore FRA</DDTEXT>
+    </item>
+   </DD01_TEXTS>
+   <DD07_TEXTS>
+    <item>
+     <VALPOS>0001</VALPOS>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DOMVALUE_L>103</DOMVALUE_L>
+     <DDTEXT>Percentuale abbattimento abbassata</DDTEXT>
+    </item>
+    <item>
+     <VALPOS>0002</VALPOS>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DOMVALUE_L>310</DOMVALUE_L>
+     <DDTEXT>Documento già provvigionato</DDTEXT>
+    </item>
+    <item>
+     <VALPOS>0003</VALPOS>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DOMVALUE_L>311</DOMVALUE_L>
+     <DDTEXT>Nessuna fattura selezionata con i parametri inseriti</DDTEXT>
+    </item>
+    <item>
+     <VALPOS>0004</VALPOS>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DOMVALUE_L>312</DOMVALUE_L>
+     <DDTEXT>La fattura non è stata contabilizzata.</DDTEXT>
+    </item>
+    <item>
+     <VALPOS>0005</VALPOS>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DOMVALUE_L>313</DOMVALUE_L>
+     <DDTEXT>Lista non attiva</DDTEXT>
+    </item>
+    <item>
+     <VALPOS>0006</VALPOS>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DOMVALUE_L>314</DOMVALUE_L>
+     <DDTEXT>Non è stato possibile determinare il codice provvigione</DDTEXT>
+    </item>
+    <item>
+     <VALPOS>0007</VALPOS>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DOMVALUE_L>315</DOMVALUE_L>
+     <DDTEXT>Codice provvigione inesistente.</DDTEXT>
+    </item>
+    <item>
+     <VALPOS>0008</VALPOS>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DOMVALUE_L>316</DOMVALUE_L>
+     <DDTEXT>Contratto non valido</DDTEXT>
+    </item>
+    <item>
+     <VALPOS>0009</VALPOS>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DOMVALUE_L>317</DOMVALUE_L>
+     <DDTEXT>Cntratto incompleto</DDTEXT>
+    </item>
+    <item>
+     <VALPOS>0010</VALPOS>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DOMVALUE_L>318</DOMVALUE_L>
+     <DDTEXT>Provvigione nulla (moltiplicaz. per zero).</DDTEXT>
+    </item>
+    <item>
+     <VALPOS>0011</VALPOS>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DOMVALUE_L>319</DOMVALUE_L>
+     <DDTEXT>no insert ZPRDO (SQL error)</DDTEXT>
+    </item>
+    <item>
+     <VALPOS>0012</VALPOS>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DOMVALUE_L>320</DOMVALUE_L>
+     <DDTEXT>Inserimento ZPRDO fallito</DDTEXT>
+    </item>
+    <item>
+     <VALPOS>0013</VALPOS>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DOMVALUE_L>321</DOMVALUE_L>
+     <DDTEXT>Convers. unità misura nel calcolo della provvigioni errata</DDTEXT>
+    </item>
+    <item>
+     <VALPOS>0014</VALPOS>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DOMVALUE_L>322</DOMVALUE_L>
+     <DDTEXT>Convers. valuta errata.</DDTEXT>
+    </item>
+    <item>
+     <VALPOS>0015</VALPOS>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DOMVALUE_L>324</DOMVALUE_L>
+     <DDTEXT>Per il mandato non esiste la parola chiave in ZVTRM</DDTEXT>
+    </item>
+    <item>
+     <VALPOS>0016</VALPOS>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DOMVALUE_L>325</DOMVALUE_L>
+     <DDTEXT>Errore nella determinazione del numero di estrazione</DDTEXT>
+    </item>
+    <item>
+     <VALPOS>0017</VALPOS>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DOMVALUE_L>326</DOMVALUE_L>
+     <DDTEXT>NESSUN RECORD ESTRATTO IN BASE ALLE SELEZIONI</DDTEXT>
+    </item>
+    <item>
+     <VALPOS>0018</VALPOS>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DOMVALUE_L>327</DOMVALUE_L>
+     <DDTEXT>Codice agente non valido per numero documento.</DDTEXT>
+    </item>
+    <item>
+     <VALPOS>0019</VALPOS>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DOMVALUE_L>340</DOMVALUE_L>
+     <DDTEXT>Prodotto Componente di KIT escluso da calcolo Provvigionale</DDTEXT>
+    </item>
+   </DD07_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

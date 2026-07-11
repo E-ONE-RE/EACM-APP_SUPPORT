@@ -1,0 +1,48 @@
+managed implementation in class /EACM/BP_I_Abbuoni unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for /EACM/I_Abbuoni //alias <alias_name>
+persistent table /eacm/abbuoni
+extensible
+draft table /eacm/abbuoni_d
+etag master LocalLastChangedAt
+lock master total etag ChangedAt
+authorization master ( global )
+{
+  create ( authorization : global );
+  update;
+  delete;
+
+  field ( readonly )
+  CreatedBy,
+  CreatedAt,
+  ChangedBy,
+  ChangedAt,
+  LocalLastChangedAt;
+
+  field ( mandatory : create )
+  Bukrs;
+
+  field ( readonly : update )
+  Bukrs;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+
+  mapping for /eacm/abbuoni corresponding extensible
+    {
+      Bukrs              = bukrs;
+      Hkont              = hkont;
+      CreatedBy          = created_by;
+      CreatedAt          = created_at;
+      ChangedBy          = changed_by;
+      ChangedAt          = changed_at;
+      LocalLastChangedAt = local_last_changed_at;
+    }
+
+}
