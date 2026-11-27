@@ -3,8 +3,11 @@ CLASS /eacm/bp_i_condsd DEFINITION
   ABSTRACT
   FINAL
   FOR BEHAVIOR OF /EACM/I_CONDSD.
+protected section.
+private section.
 ENDCLASS.
 
-CLASS /eacm/bp_i_condsd IMPLEMENTATION.
-ENDCLASS.
 
+
+CLASS /EACM/BP_I_CONDSD IMPLEMENTATION.
+ENDCLASS.

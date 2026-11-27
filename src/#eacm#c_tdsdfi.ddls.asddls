@@ -4,6 +4,9 @@
 define root view entity /EACM/C_Tdsdfi
   provider contract transactional_query
   as projection on /EACM/I_Tdsdfi
+
+  association [1..1] to /EACM/I_Tdsdfi as _BaseEntity on  $projection.Vkorg = _BaseEntity.Vkorg
+                                                      and $projection.Fkart = _BaseEntity.Fkart
 {
   key Vkorg,
   key Fkart,
@@ -12,5 +15,6 @@ define root view entity /EACM/C_Tdsdfi
       CreatedAt,
       ChangedBy,
       ChangedAt,
-      LocalLastChangedAt
+      LocalLastChangedAt,
+      _BaseEntity
 }
